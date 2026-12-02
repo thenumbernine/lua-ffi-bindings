@@ -1,7 +1,6 @@
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
+
 # Common Headers Ported to LuaJIT FFI.
-
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
-
 
 This repo contains luajit-C bindings for lots of common C files and some 3rd party libraries.
 
